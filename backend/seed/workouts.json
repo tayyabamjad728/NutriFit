@@ -1,0 +1,1172 @@
+[
+ {
+  "id": "strength-01",
+  "name": "Push-ups",
+  "category": "Strength Training",
+  "difficulty": "Beginner",
+  "duration": 15,
+  "calories": 100,
+  "equipment": "No equipment",
+  "sets": 3,
+  "repetitions": 10,
+  "restTime": 45,
+  "description": "Build chest, shoulder, and arm strength with a controlled bodyweight press.",
+  "instructions": "Place your hands just wider than your shoulders. Keep your body in a straight line, lower your chest with control, then press back up.",
+  "safetyTip": "Keep your wrists comfortable and elbows angled slightly back. Use an elevated surface or knees-down version if you cannot keep a steady body line.",
+  "image": "/images/workouts/strength-01.webp",
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "March gently for two minutes, then roll your shoulders and move your arms through a comfortable range."
+   },
+   {
+    "name": "Push-ups",
+    "sets": 3,
+    "reps": 10,
+    "rest": 45,
+    "instructions": "Place your hands just wider than your shoulders. Keep your body in a straight line, lower your chest with control, then press back up."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Walk easily for one minute, then gently stretch the chest, shoulders, and arms you used."
+   }
+  ]
+ },
+ {
+  "id": "strength-02",
+  "name": "Dumbbell Bench Press",
+  "category": "Strength Training",
+  "difficulty": "Intermediate",
+  "duration": 20,
+  "calories": 140,
+  "equipment": "Dumbbells and bench",
+  "sets": 4,
+  "repetitions": 10,
+  "restTime": 60,
+  "description": "Strengthen your chest and triceps with a stable, controlled dumbbell press.",
+  "instructions": "Lie on a stable bench with feet planted and dumbbells beside your chest. Press upward without locking your elbows, then lower slowly.",
+  "safetyTip": "Choose a weight you can control and ask for a spotter when lifting heavy. Stop if your shoulders feel pinched or painful.",
+  "image": "/images/workouts/strength-02.webp",
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "March gently for two minutes, then roll your shoulders and move your arms through a comfortable range."
+   },
+   {
+    "name": "Dumbbell Bench Press",
+    "sets": 4,
+    "reps": 10,
+    "rest": 60,
+    "instructions": "Lie on a stable bench with feet planted and dumbbells beside your chest. Press upward without locking your elbows, then lower slowly."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Walk easily for one minute, then gently stretch the chest, shoulders, and arms you used."
+   }
+  ]
+ },
+ {
+  "id": "strength-03",
+  "name": "Dumbbell Shoulder Press",
+  "category": "Strength Training",
+  "difficulty": "Intermediate",
+  "duration": 15,
+  "calories": 110,
+  "equipment": "Dumbbells",
+  "sets": 3,
+  "repetitions": 12,
+  "restTime": 45,
+  "description": "Develop shoulder strength with an overhead press and a steady torso.",
+  "instructions": "Hold light dumbbells at shoulder height, brace your abdomen, press overhead, and lower slowly with your ribs stacked over your hips.",
+  "safetyTip": "Use a pain-free range and avoid arching your lower back. Reduce the weight if you cannot keep your torso steady.",
+  "image": "/images/workouts/strength-03.webp",
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "March gently for two minutes, then roll your shoulders and move your arms through a comfortable range."
+   },
+   {
+    "name": "Dumbbell Shoulder Press",
+    "sets": 3,
+    "reps": 12,
+    "rest": 45,
+    "instructions": "Hold light dumbbells at shoulder height, brace your abdomen, press overhead, and lower slowly with your ribs stacked over your hips."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Walk easily for one minute, then gently stretch the chest, shoulders, and arms you used."
+   }
+  ]
+ },
+ {
+  "id": "cardio-01",
+  "name": "Running",
+  "category": "Cardio",
+  "difficulty": "Intermediate",
+  "duration": 30,
+  "calories": 300,
+  "equipment": "No equipment",
+  "sets": 1,
+  "repetitions": "30 min",
+  "restTime": 0,
+  "description": "Build endurance with a steady run at a comfortable, conversational effort.",
+  "instructions": "Run tall with relaxed shoulders and short, comfortable strides. Keep an easy pace and slow to a walk whenever you need to recover.",
+  "safetyTip": "Wear supportive shoes, choose a clear surface, and build time gradually. Stop for sharp pain, dizziness, or unusual shortness of breath.",
+  "image": "/images/workouts/cardio-01.webp",
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "Start with two minutes of easy walking or very light pedaling, then gradually increase your pace."
+   },
+   {
+    "name": "Running",
+    "sets": 1,
+    "reps": "30 min",
+    "rest": 0,
+    "instructions": "Run tall with relaxed shoulders and short, comfortable strides. Keep an easy pace and slow to a walk whenever you need to recover."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Reduce your pace for one minute and keep moving gently until your breathing settles."
+   }
+  ]
+ },
+ {
+  "id": "cardio-02",
+  "name": "Cycling",
+  "category": "Cardio",
+  "difficulty": "Intermediate",
+  "duration": 35,
+  "calories": 280,
+  "equipment": "Bicycle",
+  "sets": 1,
+  "repetitions": "35 min",
+  "restTime": 0,
+  "description": "Improve cardiovascular fitness with low-impact, steady-paced cycling.",
+  "instructions": "Set the saddle so your knee stays softly bent at the bottom of each pedal stroke. Pedal smoothly at a conversational effort and relax your shoulders.",
+  "safetyTip": "Check the bike setup and brakes before riding. Wear a helmet outdoors and lower resistance if your knees or hips become uncomfortable.",
+  "image": "/images/workouts/cardio-02.webp",
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "Start with two minutes of easy walking or very light pedaling, then gradually increase your pace."
+   },
+   {
+    "name": "Cycling",
+    "sets": 1,
+    "reps": "35 min",
+    "rest": 0,
+    "instructions": "Set the saddle so your knee stays softly bent at the bottom of each pedal stroke. Pedal smoothly at a conversational effort and relax your shoulders."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Reduce your pace for one minute and keep moving gently until your breathing settles."
+   }
+  ]
+ },
+ {
+  "id": "cardio-03",
+  "name": "Jumping Jacks",
+  "category": "Cardio",
+  "difficulty": "Beginner",
+  "duration": 10,
+  "calories": 90,
+  "equipment": "No equipment",
+  "sets": 4,
+  "repetitions": "30 sec",
+  "restTime": 30,
+  "description": "Raise your heart rate with a simple full-body cardio movement.",
+  "instructions": "Jump your feet apart as your arms rise overhead, then return to the center. Land softly with knees relaxed; step one foot at a time for a low-impact option.",
+  "safetyTip": "Use a clear, nonslip surface and keep each landing quiet. Choose the step-out version if jumping is uncomfortable.",
+  "image": "/images/workouts/cardio-03.webp",
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "Start with two minutes of easy walking or very light pedaling, then gradually increase your pace."
+   },
+   {
+    "name": "Jumping Jacks",
+    "sets": 4,
+    "reps": "30 sec",
+    "rest": 30,
+    "instructions": "Jump your feet apart as your arms rise overhead, then return to the center. Land softly with knees relaxed; step one foot at a time for a low-impact option."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Reduce your pace for one minute and keep moving gently until your breathing settles."
+   }
+  ]
+ },
+ {
+  "id": "yoga-01",
+  "name": "Downward Facing Dog",
+  "category": "Yoga",
+  "difficulty": "Beginner",
+  "duration": 8,
+  "calories": 45,
+  "equipment": "Exercise mat",
+  "sets": 3,
+  "repetitions": "30 sec",
+  "restTime": 20,
+  "description": "Open your shoulders and the backs of your legs in a foundational yoga pose.",
+  "instructions": "From hands and knees, tuck your toes and lift your hips up and back. Press gently through your hands and keep your neck relaxed.",
+  "safetyTip": "Keep a soft bend in your knees if needed and avoid forcing your heels down. Come out of the pose if your wrists or shoulders hurt.",
+  "image": "/images/workouts/yoga-01.webp",
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "Take slow breaths and gently move your shoulders, hips, and spine before settling into the pose."
+   },
+   {
+    "name": "Downward Facing Dog",
+    "sets": 3,
+    "reps": "30 sec",
+    "rest": 20,
+    "instructions": "From hands and knees, tuck your toes and lift your hips up and back. Press gently through your hands and keep your neck relaxed."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Release the pose slowly, rest in a comfortable position, and take several easy breaths."
+   }
+  ]
+ },
+ {
+  "id": "yoga-02",
+  "name": "Tree Pose",
+  "category": "Yoga",
+  "difficulty": "Beginner",
+  "duration": 6,
+  "calories": 30,
+  "equipment": "Exercise mat",
+  "sets": 3,
+  "repetitions": "30 sec each side",
+  "restTime": 15,
+  "description": "Practice balance and concentration with a gentle standing yoga pose.",
+  "instructions": "Stand tall, place one foot against your opposite calf or inner thigh, and bring your hands together or overhead while looking at a steady point.",
+  "safetyTip": "Do not press your foot against your knee. Stand beside a wall or chair for support and keep the lifted foot low if balance feels uncertain.",
+  "image": "/images/workouts/yoga-02.webp",
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "Take slow breaths and gently move your shoulders, hips, and spine before settling into the pose."
+   },
+   {
+    "name": "Tree Pose",
+    "sets": 3,
+    "reps": "30 sec each side",
+    "rest": 15,
+    "instructions": "Stand tall, place one foot against your opposite calf or inner thigh, and bring your hands together or overhead while looking at a steady point."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Release the pose slowly, rest in a comfortable position, and take several easy breaths."
+   }
+  ]
+ },
+ {
+  "id": "yoga-04",
+  "name": "Warrior II Pose",
+  "category": "Yoga",
+  "difficulty": "Intermediate",
+  "duration": 10,
+  "calories": 55,
+  "equipment": "Exercise mat",
+  "sets": 3,
+  "repetitions": "30 sec each side",
+  "restTime": 20,
+  "description": "Build lower-body endurance and focus in a strong standing posture.",
+  "instructions": "Step into a comfortable wide stance, bend your front knee over your ankle, extend both arms at shoulder height, and gaze over your front hand.",
+  "safetyTip": "Keep the front knee tracking in the same direction as your toes. Shorten your stance if your hips or knees feel strained.",
+  "image": "/images/workouts/yoga-04.webp",
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "Take slow breaths and gently move your shoulders, hips, and spine before settling into the pose."
+   },
+   {
+    "name": "Warrior II Pose",
+    "sets": 3,
+    "reps": "30 sec each side",
+    "rest": 20,
+    "instructions": "Step into a comfortable wide stance, bend your front knee over your ankle, extend both arms at shoulder height, and gaze over your front hand."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Release the pose slowly, rest in a comfortable position, and take several easy breaths."
+   }
+  ]
+ },
+ {
+  "id": "flexibility-01",
+  "name": "Standing Hamstring Stretch",
+  "category": "Flexibility",
+  "difficulty": "Beginner",
+  "duration": 8,
+  "calories": 30,
+  "equipment": "No equipment",
+  "sets": 2,
+  "repetitions": "30 sec each side",
+  "restTime": 15,
+  "description": "Gently stretch the backs of your thighs with a standing hip hinge.",
+  "instructions": "Place one heel forward with toes lifted, soften the standing knee, and hinge at your hips while keeping your back long.",
+  "safetyTip": "Aim for a mild stretch rather than pain, and avoid rounding or bouncing. Hold a wall if you need help with balance.",
+  "image": "/images/workouts/flexibility-01.webp",
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "Walk or march gently for two minutes so your muscles feel warm before stretching."
+   },
+   {
+    "name": "Standing Hamstring Stretch",
+    "sets": 2,
+    "reps": "30 sec each side",
+    "rest": 15,
+    "instructions": "Place one heel forward with toes lifted, soften the standing knee, and hinge at your hips while keeping your back long."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Come out of the stretch slowly and move the area through a comfortable, relaxed range."
+   }
+  ]
+ },
+ {
+  "id": "flexibility-02",
+  "name": "Butterfly Stretch",
+  "category": "Flexibility",
+  "difficulty": "Beginner",
+  "duration": 7,
+  "calories": 25,
+  "equipment": "Exercise mat",
+  "sets": 2,
+  "repetitions": "40 sec",
+  "restTime": 15,
+  "description": "Open your hips and inner thighs with a relaxed seated stretch.",
+  "instructions": "Sit tall with the soles of your feet together. Let your knees fall outward naturally and hinge forward only as far as comfortable.",
+  "safetyTip": "Do not push your knees toward the floor. Sit on a folded towel if your hips or back need extra support.",
+  "image": "/images/workouts/flexibility-02.webp",
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "Walk or march gently for two minutes so your muscles feel warm before stretching."
+   },
+   {
+    "name": "Butterfly Stretch",
+    "sets": 2,
+    "reps": "40 sec",
+    "rest": 15,
+    "instructions": "Sit tall with the soles of your feet together. Let your knees fall outward naturally and hinge forward only as far as comfortable."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Come out of the stretch slowly and move the area through a comfortable, relaxed range."
+   }
+  ]
+ },
+ {
+  "id": "flexibility-03",
+  "name": "Shoulder Stretch",
+  "category": "Flexibility",
+  "difficulty": "Beginner",
+  "duration": 6,
+  "calories": 20,
+  "equipment": "No equipment",
+  "sets": 2,
+  "repetitions": "30 sec each arm",
+  "restTime": 10,
+  "description": "Ease shoulder tension with a gentle cross-body stretch.",
+  "instructions": "Bring one arm across your chest, support it with the other arm, keep the stretching shoulder relaxed, and breathe easily.",
+  "safetyTip": "Keep the stretch gentle and do not pull on your elbow. Stop if you feel tingling, numbness, or sharp pain.",
+  "image": "/images/workouts/flexibility-03.webp",
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "Walk or march gently for two minutes so your muscles feel warm before stretching."
+   },
+   {
+    "name": "Shoulder Stretch",
+    "sets": 2,
+    "reps": "30 sec each arm",
+    "rest": 10,
+    "instructions": "Bring one arm across your chest, support it with the other arm, keep the stretching shoulder relaxed, and breathe easily."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Come out of the stretch slowly and move the area through a comfortable, relaxed range."
+   }
+  ]
+ },
+ {
+  "id": "hiit-01",
+  "name": "Burpees",
+  "category": "HIIT",
+  "difficulty": "Advanced",
+  "duration": 12,
+  "calories": 150,
+  "equipment": "No equipment",
+  "sets": 4,
+  "repetitions": 8,
+  "restTime": 60,
+  "description": "Combine a squat, plank, and return to standing for a challenging full-body interval.",
+  "instructions": "Squat and place your hands on the floor, step or hop back to a strong plank, return your feet under you, then stand. Add a jump only if it feels controlled.",
+  "safetyTip": "Use step-backs instead of jumping to reduce impact. Keep your abdomen braced and stop if your wrists, back, or knees become painful.",
+  "image": null,
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "March in place, circle your arms, and practice a few easy squats before starting the intervals."
+   },
+   {
+    "name": "Burpees",
+    "sets": 4,
+    "reps": 8,
+    "rest": 60,
+    "instructions": "Squat and place your hands on the floor, step or hop back to a strong plank, return your feet under you, then stand. Add a jump only if it feels controlled."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Walk slowly for one minute and let your breathing return toward normal before you sit down."
+   }
+  ]
+ },
+ {
+  "id": "hiit-02",
+  "name": "Mountain Climbers",
+  "category": "HIIT",
+  "difficulty": "Intermediate",
+  "duration": 12,
+  "calories": 130,
+  "equipment": "Exercise mat",
+  "sets": 4,
+  "repetitions": "30 sec",
+  "restTime": 30,
+  "description": "Train your core and cardio fitness with alternating knee drives from a strong plank.",
+  "instructions": "Start in a high plank with shoulders over wrists. Drive one knee toward your chest, switch legs smoothly, and keep your hips steady.",
+  "safetyTip": "Slow the pace or elevate your hands if your lower back sags. Keep wrists comfortable and stop if you feel joint pain.",
+  "image": null,
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "March in place, circle your arms, and practice a few easy squats before starting the intervals."
+   },
+   {
+    "name": "Mountain Climbers",
+    "sets": 4,
+    "reps": "30 sec",
+    "rest": 30,
+    "instructions": "Start in a high plank with shoulders over wrists. Drive one knee toward your chest, switch legs smoothly, and keep your hips steady."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Walk slowly for one minute and let your breathing return toward normal before you sit down."
+   }
+  ]
+ },
+ {
+  "id": "hiit-03",
+  "name": "Jump Squats",
+  "category": "HIIT",
+  "difficulty": "Advanced",
+  "duration": 10,
+  "calories": 125,
+  "equipment": "No equipment",
+  "sets": 3,
+  "repetitions": 8,
+  "restTime": 60,
+  "description": "Add a small, controlled jump to a squat for a short power interval.",
+  "instructions": "Lower into a comfortable squat, swing your arms naturally, jump only as high as you can land softly, then reset before the next repetition.",
+  "safetyTip": "Keep knees aligned over your toes and land quietly with bent knees. Replace the jump with a regular squat if impact is uncomfortable.",
+  "image": null,
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "March in place, circle your arms, and practice a few easy squats before starting the intervals."
+   },
+   {
+    "name": "Jump Squats",
+    "sets": 3,
+    "reps": 8,
+    "rest": 60,
+    "instructions": "Lower into a comfortable squat, swing your arms naturally, jump only as high as you can land softly, then reset before the next repetition."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Walk slowly for one minute and let your breathing return toward normal before you sit down."
+   }
+  ]
+ },
+ {
+  "id": "core-01",
+  "name": "Forearm Plank",
+  "category": "Core Training",
+  "difficulty": "Intermediate",
+  "duration": 10,
+  "calories": 70,
+  "equipment": "Exercise mat",
+  "sets": 3,
+  "repetitions": "20\u201330 sec",
+  "restTime": 30,
+  "description": "Strengthen your core and shoulders with a steady forearm hold.",
+  "instructions": "Place elbows beneath your shoulders and extend your legs behind you. Brace gently to keep a long line from head to heels while breathing normally.",
+  "safetyTip": "End the hold when your hips sag or your back feels uncomfortable. Drop your knees to the mat to keep the position controlled.",
+  "image": null,
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "Gently tilt your pelvis and take a few slow breaths while keeping your back comfortable."
+   },
+   {
+    "name": "Forearm Plank",
+    "sets": 3,
+    "reps": "20\u201330 sec",
+    "rest": 30,
+    "instructions": "Place elbows beneath your shoulders and extend your legs behind you. Brace gently to keep a long line from head to heels while breathing normally."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Release your core, roll onto your side, and take a short easy walk or gentle stretch."
+   }
+  ]
+ },
+ {
+  "id": "core-04",
+  "name": "Russian Twists",
+  "category": "Core Training",
+  "difficulty": "Intermediate",
+  "duration": 10,
+  "calories": 75,
+  "equipment": "Exercise mat",
+  "sets": 3,
+  "repetitions": "12 total",
+  "restTime": 30,
+  "description": "Train rotational core control with small, deliberate side-to-side turns.",
+  "instructions": "Sit with knees bent and chest lifted, lean back slightly, and rotate your ribcage from side to side. Keep your feet on the floor for an easier version.",
+  "safetyTip": "Move from your upper torso rather than yanking your arms. Keep the range small and stop if your lower back feels strained.",
+  "image": null,
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "Gently tilt your pelvis and take a few slow breaths while keeping your back comfortable."
+   },
+   {
+    "name": "Russian Twists",
+    "sets": 3,
+    "reps": "12 total",
+    "rest": 30,
+    "instructions": "Sit with knees bent and chest lifted, lean back slightly, and rotate your ribcage from side to side. Keep your feet on the floor for an easier version."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Release your core, roll onto your side, and take a short easy walk or gentle stretch."
+   }
+  ]
+ },
+ {
+  "id": "core-03",
+  "name": "Leg Raises",
+  "category": "Core Training",
+  "difficulty": "Intermediate",
+  "duration": 12,
+  "calories": 85,
+  "equipment": "Exercise mat",
+  "sets": 3,
+  "repetitions": 10,
+  "restTime": 45,
+  "description": "Challenge your lower abdominals with controlled leg lifting and lowering.",
+  "instructions": "Lie on your back with legs together. Lift them only as high as you can keep your lower back supported, then lower slowly.",
+  "safetyTip": "Bend your knees or reduce the lowering range if your back arches. Stop if you feel back pain rather than abdominal effort.",
+  "image": null,
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "Gently tilt your pelvis and take a few slow breaths while keeping your back comfortable."
+   },
+   {
+    "name": "Leg Raises",
+    "sets": 3,
+    "reps": 10,
+    "rest": 45,
+    "instructions": "Lie on your back with legs together. Lift them only as high as you can keep your lower back supported, then lower slowly."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Release your core, roll onto your side, and take a short easy walk or gentle stretch."
+   }
+  ]
+ },
+ {
+  "id": "lower-01",
+  "name": "Reverse Lunges",
+  "category": "Lower Body",
+  "difficulty": "Intermediate",
+  "duration": 18,
+  "calories": 150,
+  "equipment": "No equipment",
+  "sets": 3,
+  "repetitions": "8 each leg",
+  "restTime": 45,
+  "description": "Strengthen your glutes and thighs with a controlled backward step.",
+  "instructions": "Step one foot back, bend both knees within a comfortable range, keep your front foot planted, and push through it to return to standing.",
+  "safetyTip": "Keep your front knee tracking over your toes and hold a wall for balance if needed. Use a smaller step if your knees feel uncomfortable.",
+  "image": null,
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "March for two minutes, then practice a few comfortable hip hinges and shallow squats."
+   },
+   {
+    "name": "Reverse Lunges",
+    "sets": 3,
+    "reps": "8 each leg",
+    "rest": 45,
+    "instructions": "Step one foot back, bend both knees within a comfortable range, keep your front foot planted, and push through it to return to standing."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Walk gently and stretch your calves and thighs without bouncing or forcing a range."
+   }
+  ]
+ },
+ {
+  "id": "lower-02",
+  "name": "Glute Bridges",
+  "category": "Lower Body",
+  "difficulty": "Beginner",
+  "duration": 15,
+  "calories": 110,
+  "equipment": "Exercise mat",
+  "sets": 3,
+  "repetitions": 12,
+  "restTime": 40,
+  "description": "Activate your glutes and hamstrings with a controlled hip lift.",
+  "instructions": "Lie with knees bent and feet planted hip-width apart. Press through your heels, lift your hips until your torso and thighs align, then lower slowly.",
+  "safetyTip": "Keep your ribs relaxed and avoid arching your lower back at the top. Reduce the lift if you feel pressure in your back.",
+  "image": null,
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "March for two minutes, then practice a few comfortable hip hinges and shallow squats."
+   },
+   {
+    "name": "Glute Bridges",
+    "sets": 3,
+    "reps": 12,
+    "rest": 40,
+    "instructions": "Lie with knees bent and feet planted hip-width apart. Press through your heels, lift your hips until your torso and thighs align, then lower slowly."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Walk gently and stretch your calves and thighs without bouncing or forcing a range."
+   }
+  ]
+ },
+ {
+  "id": "lower-03",
+  "name": "Calf Raises",
+  "category": "Lower Body",
+  "difficulty": "Beginner",
+  "duration": 10,
+  "calories": 60,
+  "equipment": "Wall for balance",
+  "sets": 3,
+  "repetitions": 15,
+  "restTime": 30,
+  "description": "Strengthen your calves and ankles with a steady standing heel lift.",
+  "instructions": "Stand tall with feet hip-width apart and fingertips near a wall. Rise onto the balls of your feet, pause briefly, then lower your heels slowly.",
+  "safetyTip": "Use a wall or sturdy support and keep the motion smooth. Avoid bouncing or working through ankle pain.",
+  "image": null,
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "March for two minutes, then practice a few comfortable hip hinges and shallow squats."
+   },
+   {
+    "name": "Calf Raises",
+    "sets": 3,
+    "reps": 15,
+    "rest": 30,
+    "instructions": "Stand tall with feet hip-width apart and fingertips near a wall. Rise onto the balls of your feet, pause briefly, then lower your heels slowly."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Walk gently and stretch your calves and thighs without bouncing or forcing a range."
+   }
+  ]
+ },
+ {
+  "id": "upper-01",
+  "name": "Tricep Dips",
+  "category": "Upper Body",
+  "difficulty": "Intermediate",
+  "duration": 12,
+  "calories": 90,
+  "equipment": "Sturdy chair",
+  "sets": 3,
+  "repetitions": 8,
+  "restTime": 60,
+  "description": "Strengthen the backs of your arms with a stable chair and a controlled range.",
+  "instructions": "Use a sturdy chair against a wall, place hands beside your hips, move hips just in front of the seat, and bend elbows a little before pressing back up.",
+  "safetyTip": "Keep your shoulders down and elbows pointing behind you. Use a shallow range; stop if your shoulders feel pinched or painful.",
+  "image": "/images/workouts/upper-01.webp",
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "Circle your shoulders gently and move your arms through a comfortable range for two minutes."
+   },
+   {
+    "name": "Tricep Dips",
+    "sets": 3,
+    "reps": 8,
+    "rest": 60,
+    "instructions": "Use a sturdy chair against a wall, place hands beside your hips, move hips just in front of the seat, and bend elbows a little before pressing back up."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Relax your shoulders and gently stretch your chest and arms while breathing normally."
+   }
+  ]
+ },
+ {
+  "id": "upper-02",
+  "name": "Lateral Raises",
+  "category": "Upper Body",
+  "difficulty": "Intermediate",
+  "duration": 12,
+  "calories": 75,
+  "equipment": "Dumbbells",
+  "sets": 3,
+  "repetitions": 12,
+  "restTime": 40,
+  "description": "Target your side shoulders with light, controlled dumbbell raises.",
+  "instructions": "Hold light dumbbells at your sides with soft elbows. Lift your arms to a comfortable height below or at shoulder level, then lower slowly.",
+  "safetyTip": "Choose light weights and keep your shoulders relaxed. Do not swing the weights or raise through shoulder pain.",
+  "image": "/images/workouts/upper-02.webp",
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "Circle your shoulders gently and move your arms through a comfortable range for two minutes."
+   },
+   {
+    "name": "Lateral Raises",
+    "sets": 3,
+    "reps": 12,
+    "rest": 40,
+    "instructions": "Hold light dumbbells at your sides with soft elbows. Lift your arms to a comfortable height below or at shoulder level, then lower slowly."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Relax your shoulders and gently stretch your chest and arms while breathing normally."
+   }
+  ]
+ },
+ {
+  "id": "upper-03",
+  "name": "Bent-Over Rows",
+  "category": "Upper Body",
+  "difficulty": "Intermediate",
+  "duration": 15,
+  "calories": 110,
+  "equipment": "Dumbbells",
+  "sets": 3,
+  "repetitions": 10,
+  "restTime": 45,
+  "description": "Strengthen your upper back and arms with a hinged dumbbell row.",
+  "instructions": "Hold dumbbells, hinge at your hips with a long neutral back, pull the weights toward your ribs, then lower them with control.",
+  "safetyTip": "Keep your abdomen gently braced and use a lighter load if your back rounds. Stop if you feel sharp back pain.",
+  "image": "/images/workouts/upper-03.webp",
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "Circle your shoulders gently and move your arms through a comfortable range for two minutes."
+   },
+   {
+    "name": "Bent-Over Rows",
+    "sets": 3,
+    "reps": 10,
+    "rest": 45,
+    "instructions": "Hold dumbbells, hinge at your hips with a long neutral back, pull the weights toward your ribs, then lower them with control."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Relax your shoulders and gently stretch your chest and arms while breathing normally."
+   }
+  ]
+ },
+ {
+  "id": "full-02",
+  "name": "Inchworms",
+  "category": "Full Body",
+  "difficulty": "Intermediate",
+  "duration": 12,
+  "calories": 100,
+  "equipment": "Exercise mat",
+  "sets": 3,
+  "repetitions": 6,
+  "restTime": 45,
+  "description": "Combine mobility, core control, and upper-body strength in one flowing movement.",
+  "instructions": "Hinge forward with soft knees, walk your hands out to a strong plank, pause briefly, then walk your hands back toward your feet and stand tall.",
+  "safetyTip": "Keep your knees soft and move your hands only as far as you can maintain a steady trunk. Use a shorter walkout if your wrists or back are sensitive.",
+  "image": null,
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "March gently, roll your shoulders, and practice a few easy hip hinges before you begin."
+   },
+   {
+    "name": "Inchworms",
+    "sets": 3,
+    "reps": 6,
+    "rest": 45,
+    "instructions": "Hinge forward with soft knees, walk your hands out to a strong plank, pause briefly, then walk your hands back toward your feet and stand tall."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Walk slowly for one minute, then gently loosen the muscles you used."
+   }
+  ]
+ },
+ {
+  "id": "full-03",
+  "name": "Thrusters",
+  "category": "Full Body",
+  "difficulty": "Intermediate",
+  "duration": 18,
+  "calories": 190,
+  "equipment": "Dumbbells",
+  "sets": 3,
+  "repetitions": 8,
+  "restTime": 60,
+  "description": "Link a squat and overhead press for a coordinated full-body exercise.",
+  "instructions": "Hold light dumbbells at shoulder height, squat to a comfortable depth, stand firmly, then press overhead without arching your back.",
+  "safetyTip": "Start with light weights and keep your ribs stacked over your hips. Skip the overhead press if it causes shoulder discomfort.",
+  "image": null,
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "March gently, roll your shoulders, and practice a few easy hip hinges before you begin."
+   },
+   {
+    "name": "Thrusters",
+    "sets": 3,
+    "reps": 8,
+    "rest": 60,
+    "instructions": "Hold light dumbbells at shoulder height, squat to a comfortable depth, stand firmly, then press overhead without arching your back."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Walk slowly for one minute, then gently loosen the muscles you used."
+   }
+  ]
+ },
+ {
+  "id": "full-04",
+  "name": "Bear Crawls",
+  "category": "Full Body",
+  "difficulty": "Advanced",
+  "duration": 10,
+  "calories": 120,
+  "equipment": "Exercise mat",
+  "sets": 3,
+  "repetitions": "20 sec",
+  "restTime": 45,
+  "description": "Train total-body coordination and core stability with a low controlled crawl.",
+  "instructions": "Start on hands and knees, lift your knees slightly, and move the opposite hand and foot together in small steps while keeping your hips steady.",
+  "safetyTip": "Take short steps and keep your spine neutral. Put your knees down between rounds or stop if your wrists or shoulders become painful.",
+  "image": null,
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "March gently, roll your shoulders, and practice a few easy hip hinges before you begin."
+   },
+   {
+    "name": "Bear Crawls",
+    "sets": 3,
+    "reps": "20 sec",
+    "rest": 45,
+    "instructions": "Start on hands and knees, lift your knees slightly, and move the opposite hand and foot together in small steps while keeping your hips steady."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Walk slowly for one minute, then gently loosen the muscles you used."
+   }
+  ]
+ },
+ {
+  "id": "beginner-01",
+  "name": "Marching in Place",
+  "category": "Beginner Workouts",
+  "difficulty": "Beginner",
+  "duration": 8,
+  "calories": 45,
+  "equipment": "No equipment",
+  "sets": 3,
+  "repetitions": "1 min",
+  "restTime": 30,
+  "description": "Start moving gently with an easy, low-impact cardio exercise.",
+  "instructions": "Stand tall and alternate lifting your knees to a comfortable height while swinging your arms at an easy pace.",
+  "safetyTip": "Keep the steps low and use a wall or chair for balance if needed. Pause if you feel dizzy or unsteady.",
+  "image": null,
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "Begin with easy marching and small shoulder circles; keep the pace comfortable."
+   },
+   {
+    "name": "Marching in Place",
+    "sets": 3,
+    "reps": "1 min",
+    "rest": 30,
+    "instructions": "Stand tall and alternate lifting your knees to a comfortable height while swinging your arms at an easy pace."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Slow down gradually, breathe normally, and stretch only within a comfortable range."
+   }
+  ]
+ },
+ {
+  "id": "beginner-03",
+  "name": "Modified Push-ups",
+  "category": "Beginner Workouts",
+  "difficulty": "Beginner",
+  "duration": 10,
+  "calories": 60,
+  "equipment": "Exercise mat",
+  "sets": 3,
+  "repetitions": 8,
+  "restTime": 45,
+  "description": "Build pressing strength with a supportive knees-down push-up variation.",
+  "instructions": "Start on hands and knees, walk your hands slightly forward, keep a straight line from head to knees, lower gently, and press back up.",
+  "safetyTip": "Keep your abdomen gently braced and elbows angled back. Reduce the range or use a wall version if your wrists or shoulders hurt.",
+  "image": null,
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "Begin with easy marching and small shoulder circles; keep the pace comfortable."
+   },
+   {
+    "name": "Modified Push-ups",
+    "sets": 3,
+    "reps": 8,
+    "rest": 45,
+    "instructions": "Start on hands and knees, walk your hands slightly forward, keep a straight line from head to knees, lower gently, and press back up."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Slow down gradually, breathe normally, and stretch only within a comfortable range."
+   }
+  ]
+ },
+ {
+  "id": "beginner-04",
+  "name": "Basic Step-ups",
+  "category": "Beginner Workouts",
+  "difficulty": "Beginner",
+  "duration": 12,
+  "calories": 85,
+  "equipment": "Low stable step",
+  "sets": 3,
+  "repetitions": "8 each leg",
+  "restTime": 30,
+  "description": "Strengthen your legs and practice balance with a low, stable step.",
+  "instructions": "Place one whole foot on a low step, press through it to stand, step down carefully, and alternate your leading leg.",
+  "safetyTip": "Use a stable, nonslip step and hold a rail or wall if needed. Keep your whole foot on the step and stop if your knee feels painful.",
+  "image": null,
+  "exercises": [
+   {
+    "name": "Gentle warm-up",
+    "sets": 1,
+    "reps": "2 min",
+    "rest": 0,
+    "instructions": "Begin with easy marching and small shoulder circles; keep the pace comfortable."
+   },
+   {
+    "name": "Basic Step-ups",
+    "sets": 3,
+    "reps": "8 each leg",
+    "rest": 30,
+    "instructions": "Place one whole foot on a low step, press through it to stand, step down carefully, and alternate your leading leg."
+   },
+   {
+    "name": "Easy cool-down",
+    "sets": 1,
+    "reps": "1 min",
+    "rest": 0,
+    "instructions": "Slow down gradually, breathe normally, and stretch only within a comfortable range."
+   }
+  ]
+ }
+]

@@ -1,0 +1,15 @@
+# Optional: a local PostgreSQL that works WITHOUT internet.
+# Needs Docker Desktop. Start it with:  docker compose up -d
+services:
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_PASSWORD: nutrifit
+      POSTGRES_DB: nutrifit
+    ports:
+      - "5432:5432"
+    volumes:
+      - nutrifit_pgdata:/var/lib/postgresql/data
+volumes:
+  nutrifit_pgdata:

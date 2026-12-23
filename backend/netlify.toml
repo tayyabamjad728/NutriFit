@@ -1,0 +1,13 @@
+# NutriFit BACKEND on Netlify (Express API as a Netlify Function)
+[build]
+  publish = "site"
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/api/:splat"
+  status = 200
+  force = true

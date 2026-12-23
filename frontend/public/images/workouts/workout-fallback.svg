@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1650 1000" role="img" aria-labelledby="title">
+  <title id="title">Workout photo unavailable</title>
+  <rect width="1650" height="1000" fill="#e6f5ef" />
+  <circle cx="825" cy="500" r="220" fill="#f5faf8" />
+  <g fill="none" stroke="#27816e" stroke-linecap="round" stroke-linejoin="round" stroke-width="34">
+    <path d="M700 500h250" />
+    <path d="M675 405v190M625 435v130M975 405v190M1025 435v130" />
+  </g>
+</svg>
